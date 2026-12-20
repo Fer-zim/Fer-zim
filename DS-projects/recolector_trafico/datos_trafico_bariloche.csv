@@ -45807,3 +45807,17 @@ timestamp_utc,arteria,sentido,distancia_km,tiempo_real_min,tiempo_base_min,demor
 2026-12-20 09:40:39,2do sombra,hacia arriba),0.31,0.6,0.6,0.0,32.4,1.0
 2026-12-20 09:40:40,Camino aeropuerto,hacia aeropuerto,5.37,4.6,4.6,0.0,69.5,1.0
 2026-12-20 09:40:42,Camino aeropuerto,hacia ciudad),5.37,4.6,4.6,0.0,69.7,1.0
+2026-12-20 10:00:39,Bustillo (km 1 a 8),hacia el centro,9.44,13.2,13.2,0.0,42.8,1.0
+2026-12-20 10:00:40,Bustillo (km 1 a 8),hacia km 8,9.03,12.3,12.3,0.0,44.1,1.0
+2026-12-20 10:00:42,Pioneros (km 1 a 8),hacia el centro,8.43,10.4,10.4,0.0,48.5,1.0
+2026-12-20 10:00:43,Pioneros (km 1 a 8),hacia km 8,8.78,11.5,11.5,0.0,45.7,1.0
+2026-12-20 10:00:44,Onelli,hacia el alto,1.38,3.5,3.5,0.0,23.8,1.0
+2026-12-20 10:00:45,Elordi,hacia el centro,1.48,3.8,3.8,0.0,23.6,1.0
+2026-12-20 10:00:46,Av 12 de octubre,hacia E,2.45,4.1,4.1,0.0,35.6,1.0
+2026-12-20 10:00:47,Av 12 de octubre,hacia W (hasta rotonda Ñireco),2.19,2.9,2.9,0.0,45.9,1.0
+2026-12-20 10:00:48,Esandi,hacia ruta,3.57,4.0,4.0,0.0,53.3,1.0
+2026-12-20 10:00:49,Esandi,hacia rotonda ñireco),6.67,8.4,8.4,0.0,47.6,1.0
+2026-12-20 10:00:50,2do sombra,hacia abajo,0.31,0.6,0.6,0.0,32.4,1.0
+2026-12-20 10:00:51,2do sombra,hacia arriba),0.31,0.6,0.6,0.0,32.4,1.0
+2026-12-20 10:00:52,Camino aeropuerto,hacia aeropuerto,5.37,4.5,4.5,0.0,71.0,1.0
+2026-12-20 10:00:53,Camino aeropuerto,hacia ciudad),5.37,4.6,4.6,0.0,69.7,1.0
